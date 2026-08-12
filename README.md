@@ -1,96 +1,73 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=38BDF8&height=100&section=header&fontSize=30&fontColor=ffffff&animation=fadeIn" width="100%"/>
+</p>
+
 <div align="center">
-  <h1>Welcome to my GitHub profile! 👋</h1>
 
-  <img src="https://komarev.com/ghpvc/?username=TenObcy125&label=Profile%20views&color=0e75b6&style=flat" alt="TenObcy125" />
+  <!-- Typing SVG Banner -->
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=2800&pause=800&color=38BDF8&center=true&vCenter=true&width=500&lines=I+am+a+Web+Developer.;React+%26+Next.js+Enthusiast.;Tailwind+CSS+Wizard.;Building+modern+web+apps." alt="Typing SVG" />
+  </a>
 
-  <h3>About Me</h3>
-  <p>
-    I'm a passionate programmer who loves building creative and functional applications. 
-    I specialize in modern web technologies, both frontend and backend. 
-    I'm always exploring new tools and frameworks to level up my skills.
+  <p align="center">
+    <b>Crafting performant, modern, and aesthetically pleasing web applications.</b>
   </p>
 
-  <h3>My portfolio website</h3>
-  <p>👇 Check out my portfolio website 👇</p>
-  <a href="https://tenobcy125.github.io" target="_blank">My portfolio</a>
-
-  <br /><br />
-
-  <div>
-    <a href="https://tenobcy125.github.io" target="_blank">
-      <img src="https://img.shields.io/badge/Built%20with-Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <!-- Social Badges -->
+  <p align="center">
+    <a href="https://linkedin.com/in/YOUR_PROFILE" target="_blank">
+      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
-    <a href="https://tenobcy125.github.io" target="_blank">
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+    <a href="https://your-portfolio.com" target="_blank">
+      <img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
     </a>
-  </div>
+    <a href="mailto:YOUR_EMAIL@DOMAIN.COM">
+      <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    </a>
+  </p>
 
-  <h3>Technologies & Tools</h3>
-
-  <div>
-    <h4>Frontend</h4>
-    <img src="https://img.shields.io/badge/React-282c34?style=flat&logo=react&logoColor=61DAFB" alt="React" />
-    <img src="https://img.shields.io/badge/Next-FCFCFC?style=flat&logo=nextdotjs&logoColor=black" alt="Next.js" />
-    <img src="https://img.shields.io/badge/HTML5-f8d1bd?style=flat&logo=html5&logoColor=E34F26" alt="HTML5" />
-    <img src="https://img.shields.io/badge/CSS3-d0eaff?style=flat&logo=css3&logoColor=1572B6" alt="CSS3" />
-    <img src="https://img.shields.io/badge/JavaScript-fff4c2?style=flat&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-    <img src="https://img.shields.io/badge/Sass-fbd1dc?style=flat&logo=sass&logoColor=CC6699" alt="Sass" />
-    <img src="https://img.shields.io/badge/Tailwind_CSS-c2f5f3?style=flat&logo=tailwind-css&logoColor=38B2AC" alt="Tailwind CSS" />
-    <img src="https://img.shields.io/badge/TypeScript-d0e7ff?style=flat&logo=typescript&logoColor=007ACC" alt="TypeScript" />
-    <img src="https://img.shields.io/badge/Three.js-ececec?style=flat&logo=three.js&logoColor=000000" alt="ThreeJS" />
-    <img src="https://img.shields.io/badge/Lua-d0e7ff?style=flat&logo=lua&logoColor=000000" alt="Lua" />
-    <img src="https://img.shields.io/badge/PHP-C3B1E1?style=flat&logo=php&logoColor=000000" alt="PHP" />
-  </div>
-
-  <div>
-    <h4>Backend</h4>
-    <img src="https://img.shields.io/badge/Python-d5e8ff?style=flat&logo=python&logoColor=3776AB" alt="Python" />
-    <img src="https://img.shields.io/badge/Express.js-eeeeee?style=flat&logo=express&logoColor=000000" alt="Express" />
-    <img src="https://img.shields.io/badge/Rust-ffd5d5?style=flat&logo=rust&logoColor=000000" alt="Rust" />
-    <img src="https://img.shields.io/badge/C%23-cad8f0?style=flat&logo=c-sharp&logoColor=239120" alt="C#" />
-  </div>
-
-  <div>
-    <h4>Databases</h4>
-    <img src="https://img.shields.io/badge/MySQL-c2d6f3?style=flat&logo=mysql&logoColor=005C84" alt="MySQL" />
-    <img src="https://img.shields.io/badge/SQLite-e4f0f5?style=flat&logo=sqlite&logoColor=07405E" alt="SQLite" />
-  </div>
-
-  <br />
-
-  <div>
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=TenObcy125&show_icons=true&theme=dracula&include_all_commits=true&count_private=true" />
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TenObcy125&layout=compact&langs_count=7&theme=dracula" />
-  </div>
-
-  <br />
-
-  <div>
-    <h3>Codewars</h3>
-    <img src="https://www.codewars.com/users/TenObcy125/badges/large" alt="Codewars Stats" />
-  </div>
 </div>
 
 <br />
-<h3>Connect with me</h3>
+
+<!-- ⚡ ABOUT ME & STACK (TWO COLUMNS) -->
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🚀 About Me</h3>
+      <ul>
+        <li>🌱 Currently learning / expanding: <b>TypeScript, Next.js Server Actions, System Design</b></li>
+        <li>🔭 Working on: <b>A SaaS Application / Open Source Project</b></li>
+        <li>💡 Focusing on: <b>Clean Code, UX/UI, Performance & Web Vitals</b></li>
+        <li>⚡ Fun fact: <i>I convert coffee into code with zero latency.</i></li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛠️ Tech Stack</h3>
+      <p>
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+        <br />
+        <img src="https://img.shields.io/badge/Tailwind_CSS-38BDF8?style=flat-square&logo=tailwindcss&logoColor=white" />
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+        <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+<!-- 📈 STATS -->
+<h3 align="center">📊 GitHub Stats & Streak</h3>
 
 <p align="center">
-  <a href="https://x.com/" target="_blank">
-    <img alt="X / Twitter" src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=twitter&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/" target="_blank">
-    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/" target="_blank">
-    <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://youtube.com/" target="_blank">
-    <img alt="YouTube" src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
-  </a>
-  <a href="https://discord.com/" target="_blank">
-    <img alt="Discord" src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
-  </a>
-  <a href="https://instagram.com/" target="_blank">
-    <img alt="Instagram" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
+  <img height="165em" src="https://github-readme-streak-stats.herokuapp.com/?user=TenObcy125&theme=tokyonight&hide_border=true" alt="Streak Stats" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=38BDF8&height=60&section=footer" width="100%"/>
 </p>
