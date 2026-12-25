@@ -4,7 +4,6 @@
 
 <div align="center">
 
-  <!-- Typing SVG Banner -->
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=2800&pause=800&color=38BDF8&center=true&vCenter=true&width=500&lines=I+am+a+Web+Developer.;React+%26+Next.js+Enthusiast.;Tailwind+CSS+Wizard.;Building+modern+web+apps." alt="Typing SVG" />
   </a>
@@ -13,15 +12,14 @@
     <b>Crafting performant, modern, and aesthetically pleasing web applications.</b>
   </p>
 
-  <!-- Social Badges -->
   <p align="center">
-    <a href="https://linkedin.com/in/YOUR_PROFILE" target="_blank">
+    <a href="https://www.linkedin.com/in/mariusz-gruca-272377384/" target="_blank">
       <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
-    <a href="https://your-portfolio.com" target="_blank">
+    <a href="https://tenobcy125.github.io/" target="_blank">
       <img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
     </a>
-    <a href="mailto:YOUR_EMAIL@DOMAIN.COM">
+    <a href="mailto:mszkola125@gmail.com">
       <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
   </p>
@@ -30,7 +28,6 @@
 
 <br />
 
-<!-- ⚡ ABOUT ME & STACK (TWO COLUMNS) -->
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -61,7 +58,6 @@
 
 ---
 
-<!-- 📈 STATS -->
 <h3 align="center">📊 GitHub Stats & Streak</h3>
 
 <p align="center">
