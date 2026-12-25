@@ -9,7 +9,7 @@
   </a>
 
   <p align="center">
-    <b>Crafting performant, modern, and aesthetically pleasing web applications.</b>
+    <b>Crafting thoughtful and efficient solutions. I use Arch btw.</b>
   </p>
 
   <p align="center">
@@ -31,21 +31,26 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🚀 About Me</h3>
+      <h3>About Me</h3>
       <ul>
-        <li>🌱 Currently learning / expanding: <b>TypeScript, Next.js Server Actions, System Design</b></li>
-        <li>🔭 Working on: <b>A SaaS Application / Open Source Project</b></li>
-        <li>💡 Focusing on: <b>Clean Code, UX/UI, Performance & Web Vitals</b></li>
-        <li>⚡ Fun fact: <i>I convert coffee into code with zero latency.</i></li>
+        <li>passionate about programming, electronics, and 3D printing</li>
+        <li>I play chess</li>
+        <li>programming technician student</li>
+        <li>OKIPT 2026 laureate</li>
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3>🛠️ Tech Stack</h3>
+      <h3>Tech Stack</h3>
       <p>
+        <img src="https://img.shields.io/badge/Golang-20232A?style=flat-square&logo=go&logoColor=61DAFB" />
+        <img src="https://img.shields.io/badge/C%2B%2B-20232A?style=flat-square&logo=cplusplus&logoColor=61DAFB" alt="C++" />        
+        <img src="https://img.shields.io/badge/C%23_%2F_.NET-20232A?style=flat-square&logo=dotnet&logoColor=61DAFB" alt="C# / .NET" />
         <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
         <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
         <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" />
         <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+        <img src="https://img.shields.io/badge/PostgreSQL-20232A?style=flat-square&logo=postgresql&logoColor=61DAFB" alt="PostgreSQL" />
+        <img src="https://img.shields.io/badge/MongoDB-20232A?style=flat-square&logo=mongodb&logoColor=61DAFB" alt="MongoDB" />
         <br />
         <img src="https://img.shields.io/badge/Tailwind_CSS-38BDF8?style=flat-square&logo=tailwindcss&logoColor=white" />
         <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
